@@ -131,12 +131,12 @@
 
                 adjust_layer { // layer 3
 // -----------------------------------------------------------------
-// |     |     | Up  |     |MCtrl|   |     |     |     |     | Off |
+// |     |     | Up  |CLock|MCtrl|   |     |     |     |     | Off |
 // |     | Left| Down|Right|     |   |     | Vol-| Vol+| Mute|     |
 // |     |     |     |     |     |   |     |     |     |     |     |
 //             |     |     |     |   |     |     |     |
                         bindings = <
-   _x_      _x_      &kp UP     _x_       &kp LC(UP)  _x_  _x_           _x_           _x_         &soft_off
+   _x_      _x_      &kp UP     &kp CAPS  &kp LC(UP)  _x_  _x_           _x_           _x_         &soft_off
    _x_      &kp LEFT &kp DOWN   &kp RIGHT _x_         _x_  &kp K_VOL_DN  &kp K_VOL_UP  &kp K_MUTE  _x_
    _x_      _x_      _x_        _x_       _x_         _x_  _x_           _x_           _x_         _x_
                      _x_        _x_       _x_         _x_  _x_           _x_
